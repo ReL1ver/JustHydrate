@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JustHydrate</string>
+    <string name="settings">Настройки</string>
+    <string name="water_drop">Капля воды</string>
+    <string name="zero_ml">0 мл</string>
+    <string name="default_goal">Цель: 2000 мл</string>
+    <string name="today_history">История сегодня</string>
+    <string name="zero_records">0 записей</string>
+    <string name="no_records">Нет записей за сегодня\nНажмите + чтобы добавить</string>
+    <string name="add_water">Добавить воду</string>
+    <string name="notification_channel_name">Напоминания о воде</string>
+    <string name="notification_channel_description">Напоминания о необходимости выпить воду</string>
+    <string name="notifications_disabled">Уведомления отключены. Включите их в настройках для напоминаний</string>
+    <string name="add_water_title">Добавить воду</string>
+    <string name="add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_record">Удалить запись</string>
+    <string name="delete_record_message">Удалить запись о %d мл?</string>
+    <string name="water_added">Добавлено %d мл</string>
+    <string name="enter_amount">Введите количество</string>
+    <string name="goal_format">Цель: %d мл</string>
+    <string name="records_count">%d записей</string>
+    <string name="water_ml">%d мл</string>
+    <string name="goal_reached">✅ Цель достигнута!</string>
+    <string name="percentage_format">%d%%</string>
+    <string name="amount_ml">Количество (мл)</string>
+    <string name="daily_goal_ml">Дневная цель (мл)</string>
+    <string name="reminder_interval">Интервал напоминаний (минуты)</string>
+    <string name="wake_up_time">Время пробуждения (ЧЧ:ММ)</string>
+    <string name="sleep_time">Время сна (ЧЧ:ММ)</string>
+    <string name="settings_title">Настройки</string>
+    <string name="save">Сохранить</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="settings_error">Ошибка сохранения настроек</string>
+    <string name="month_progress">Прогресс за месяц</string>
+    <string name="tab_today">Сегодня</string>
+    <string name="tab_calendar">Календарь</string>
+</resources>
